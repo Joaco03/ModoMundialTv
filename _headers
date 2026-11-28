@@ -27,3 +27,9 @@
   Cache-Control: public, max-age=0, must-revalidate
 /4/index.html
   Cache-Control: public, max-age=0, must-revalidate
+
+# Quinta landing (campana TikTok, linea 3544 31-6783) - tambien siempre fresca.
+/5/
+  Cache-Control: public, max-age=0, must-revalidate
+/5/index.html
+  Cache-Control: public, max-age=0, must-revalidate
