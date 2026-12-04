@@ -33,3 +33,9 @@
   Cache-Control: public, max-age=0, must-revalidate
 /5/index.html
   Cache-Control: public, max-age=0, must-revalidate
+
+# Sexta landing (campana TikTok otra cuenta, linea 3187) - tambien siempre fresca.
+/6/
+  Cache-Control: public, max-age=0, must-revalidate
+/6/index.html
+  Cache-Control: public, max-age=0, must-revalidate
