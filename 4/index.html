@@ -608,6 +608,23 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
   }
 </script>
 
+<!-- Rotacion de WhatsApp: cada visitante va a uno de los dos numeros (50/50) y siempre vuelve al mismo.
+     Si un numero se bloquea, sacarlo de la lista y queda todo al otro. -->
+<script>
+  (function(){
+    var numeros = ['5491170663187', '5493544316783']; // 3187 (principal) y 3544 (secundario)
+    var n;
+    try { n = localStorage.getItem('mmtv_wa'); } catch(e) {}
+    if (numeros.indexOf(n) === -1) {
+      n = numeros[Math.floor(Math.random() * numeros.length)];
+      try { localStorage.setItem('mmtv_wa', n); } catch(e) {}
+    }
+    document.querySelectorAll('a[href*="wa.me/"]').forEach(function(a){
+      a.href = a.href.replace(/wa\.me\/\d+/, 'wa.me/' + n);
+    });
+  })();
+</script>
+
 <!-- TikTok - Evento Contact al tocar WhatsApp -->
 <script>
   document.addEventListener('click', function(e){
